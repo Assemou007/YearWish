@@ -1,0 +1,10 @@
+{
+  "name": "Magie du Nouvel An",
+  "short_name": "Magie du Nouvel An",
+  "lang": "fr",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0520",
+  "theme_color": "#0b0520",
+  "description": "Crée et partage une carte de bonne année personnalisée, pleine de vœux et de magie."
+}
