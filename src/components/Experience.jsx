@@ -266,25 +266,27 @@ export default function Experience({ card, onMakeAnother }) {
         )}
       </AnimatePresence>
 
-      <motion.button
-        className="fab-make"
-        type="button"
-        onClick={onMakeAnother}
-        initial={reducedMotion ? false : { opacity: 0, y: 24, scale: 0.9 }}
-        animate={{ opacity: 1, y: 0, scale: 1 }}
-        whileHover={reducedMotion ? undefined : { y: -2, scale: 1.04 }}
-        whileTap={reducedMotion ? undefined : { scale: 0.97 }}
-        transition={{
-          duration: 0.55,
-          delay: reducedMotion ? 0 : 0.8,
-          ease: [0.22, 1, 0.36, 1],
-        }}
-      >
-        <span className="fab-make__spark" aria-hidden="true">
-          ✦
-        </span>
-        Créer une autre carte
-      </motion.button>
+      {blown && (
+        <motion.button
+          className="fab-make"
+          type="button"
+          onClick={onMakeAnother}
+          initial={reducedMotion ? false : { opacity: 0, y: 24, scale: 0.9 }}
+          animate={{ opacity: 1, y: 0, scale: 1 }}
+          whileHover={reducedMotion ? undefined : { y: -2, scale: 1.04 }}
+          whileTap={reducedMotion ? undefined : { scale: 0.97 }}
+          transition={{
+            duration: 0.55,
+            delay: reducedMotion ? 0 : 0.4,
+            ease: [0.22, 1, 0.36, 1],
+          }}
+        >
+          <span className="fab-make__spark" aria-hidden="true">
+            ✦
+          </span>
+          Créer une autre carte
+        </motion.button>
+      )}
     </section>
   );
 }

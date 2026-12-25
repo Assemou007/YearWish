@@ -167,8 +167,9 @@ export function SupportDock() {
         <span className="support-dock__heart" aria-hidden="true">
           ♥
         </span>
-        <span>Soutenir</span>
-        <span className="hidden sm:inline">le projet</span>
+        <span className="support-dock__label">
+          Soutenir<span className="hidden sm:inline"> le projet</span>
+        </span>
       </button>
       <DonationModal
         open={donationOpen}

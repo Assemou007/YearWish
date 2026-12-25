@@ -2005,7 +2005,7 @@
   position: relative;
   width: min(100%, 42rem);
   margin: 2.6rem auto 0;
-  padding: 0 1rem;
+  padding: 0 1rem 1.5rem;
   text-align: center;
 }
 
@@ -2322,6 +2322,17 @@
   color: var(--color-berry-400);
   font-size: 0.78rem;
   line-height: 1;
+}
+
+@media (max-width: 520px) {
+  .support-dock {
+    padding: 0.62rem;
+    border-radius: 9999px;
+  }
+
+  .support-dock__label {
+    display: none;
+  }
 }
 
 /* ------------------------------------------------------------------ */
